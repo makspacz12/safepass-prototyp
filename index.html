@@ -1426,10 +1426,10 @@
               <p class="text-[14px] text-slate-600 mt-1.5 leading-relaxed">Anna ma cukrzycę i jest na koncercie na PGE Narodowym. Tak wygląda SafePass z jej perspektywy.</p>
             </div>
             <ol class="space-y-4">
-              ${guideStep(1, 'Zgłoś chorobę', 'W zakładce Choroby zgłoś na przykład astmę i dołącz zaświadczenie od lekarza. Zgłoszenie od razu trafia do weryfikatora.')}
-              ${guideStep(2, 'Wezwij pomoc', 'Czerwony przycisk SOS wysyła położenie i opis. Wyłącz lokalizację, żeby zobaczyć, co się dzieje bez niej. Potem przełącz się na Ochronę.')}
-              ${guideStep(3, 'Pomóż komuś obok', 'W zakładce Pomoc widać tylko przybliżone miejsce. Dokładne położenie i wygląd osoby pojawiają się dopiero po zgłoszeniu gotowości.')}
-              ${guideStep(4, 'Porozmawiaj anonimowo', 'W Czatach przyjmij zaproszenie. Piszesz jako Zielona Sowa, a zgłoszona wiadomość trafia do organizatora.')}
+              ${guideStep(1, 'Zgłoś chorobę', 'W zakładce Choroby wybierz na przykład astmę i wyślij dokument potwierdzający, że na nią chorujesz. Zgłoszenie od razu trafia do weryfikatora.')}
+              ${guideStep(2, 'Wezwij pomoc', 'Czerwony przycisk SOS wysyła ochronie Twoje położenie i krótki opis sytuacji. Gdy lokalizacja jest wyłączona, aplikacja poprosi o jej włączenie albo podpowie telefon pod 112.')}
+              ${guideStep(3, 'Pomóż komuś obok', 'W zakładce Pomoc widzisz tylko przybliżone miejsce osoby, która wezwała pomoc. Dokładne położenie i jej wygląd zobaczysz po kliknięciu „Mogę pomóc”.')}
+              ${guideStep(4, 'Porozmawiaj anonimowo', 'W Czatach przyjmij zaproszenie. Piszesz jako Zielona Sowa, a nieodpowiednią wiadomość możesz zgłosić organizatorowi.')}
             </ol>
             <div class="flex flex-wrap gap-2">
               <button onclick="app.setRole('SECURITY')" class="px-3.5 py-2 rounded-xl bg-slate-900 text-white text-[13px] font-semibold hover:bg-slate-800">Zobacz bramkę ochrony</button>
@@ -1656,7 +1656,7 @@
             <ol class="space-y-4">
               ${guideStep(1, 'Sprawdź osobę na bramce', 'Wpisz ABA300000. Zobaczysz Annę Kowalską i jej przedmioty, ale nie dowiesz się, na co choruje.')}
               ${guideStep(2, 'Nieznany numer i konto służbowe', 'XYZ999999 nie ma konta, a CDO441209 należy do pracownika. W obu przypadkach obowiązuje zwykła procedura.')}
-              ${guideStep(3, 'Obsłuż wezwanie', 'W Wezwaniach przyjmij zgłoszenie, zmień ochroniarza w nagłówku, żeby zobaczyć, że nikt inny go już nie przejmie, a potem potwierdź dotarcie na miejsce.')}
+              ${guideStep(3, 'Obsłuż wezwanie', 'W Wezwaniach przyjmij zgłoszenie. Od tej chwili nikt inny go nie przejmie. Gdy dotrzesz do osoby, kliknij „Jestem na miejscu”.')}
             </ol>
             <button onclick="app.setRole('ORGANISER')" class="px-3.5 py-2 rounded-xl bg-slate-900 text-white text-[13px] font-semibold hover:bg-slate-800">Zobacz to u organizatora</button>
           </div>
